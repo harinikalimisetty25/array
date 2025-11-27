@@ -6,7 +6,7 @@ function loadData(){
     //     arrayElements.innerHTML += ${numbers[i]}, ;
 
     //map()
-    numbers.map((ele)=>{arrayElements.innerHTML += ${ele}, ;});
+    numbers.map((ele)=>{arrayElements.innerHTML += `${ele},` ;});
 }
 
 function calculate(){
